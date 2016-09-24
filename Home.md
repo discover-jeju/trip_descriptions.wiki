@@ -55,4 +55,25 @@
 
 (클릭해서 봅시다!)
 
+## mardown 편집 프로그램
+* [MacDown](http://macdown.uranusjr.com/) - Mac OS X 전용. 가볍고 빠름.
+* [Atom](https://atom.io/) + [markdown-writer](https://atom.io/packages/markdown-writer) - 범용 에디터. preview 및 cheatsheet 제공
+
+![Atom+](https://lh3.googleusercontent.com/-ffXLh3OgO_s/V-VvkjBVhcI/AAAAAAABgWM/dyMDwbBRvakC5pKNfNtlHktTt-NKheqPgCL0B/h857/2016-09-23.png)
+
+* webstorm - 자세한 설명은 생략함. 말이 필요없는 jetBrains
+
+# MSS(Malibu Sheet System)에 github .md 파일을 연결하는 법
+* discover-jeju는 초기 데이터 적재를 위해 MSS(Malibu Sheet System)를 사용합니다.
+    1. 먼저 github에 연결할 .md 파일에서 Raw 버튼을 눌러 원본 주소를 얻습니다.
+
+        ![raw](https://lh3.googleusercontent.com/-XDwTpBD11HE/V-YTn8icSyI/AAAAAAABgZU/wMw-YyaVA1YZ9qbIZEbeTB6nw4Oi38nggCL0B/h67/2016-09-23.png)
+
+    1. https://raw.githubusercontent.com/discover-jeju/trip_descriptions/master/docs/... 로 시작하는 주소를 복사
+    1. 공용 google sheet 파일에서 Tour worksheet로 가서 description 에 해당 주소를 복사한다.
+
+        ![sheet](https://lh3.googleusercontent.com/-WwmtMhsLEN4/V-YUCSCBhTI/AAAAAAABgZg/thMyctOMfcYzhQsaY9waOhx7ntVANhhZACL0B/h298/2016-09-23.png)
+
+    1. admin 으로 discover-jeju에 접속. 데이터 리로드 버튼을 누른다.
+
 * 약간 익숙하지 않을 수도 있지만 임의로 문서를 꾸미는 것을 제한하고 변경이력 관리가 용이한 매우 강력한 문서 저작 방법이므로 모두가 숙지하자!
