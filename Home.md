@@ -41,7 +41,7 @@
 ```
 * 동영상 링크
     * 스샷을 포함함
-    * youtube 링크는 보통 ```http://www.youtube.com/watch?v=XXXXX``` 형식인데 XXXX가 youtube 동영상의 **키*임. 이하 youtube key라고 하겠음.
+    * youtube 링크는 보통 ```http://www.youtube.com/watch?v=XXXXX``` 형식인데 XXXX가 youtube 동영상의 **키**임. 이하 youtube key라고 하겠음.
     * ```[![]()]()``` 과 같은 형식
         1. ```[![동영상 설명]()]()``` : 첫번째 [] 안엔 동영상의 설명을 적는다
         1. ```[![동영상 설명](http://img.youtube.com/vi/youtube_key/0.jpg)]()``` : 두번째 () 안엔 동영상의 설명을 적는다. 0.jpg는 youtube 쪽에서 자동 생성
