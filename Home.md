@@ -63,7 +63,7 @@
 
 * webstorm - 자세한 설명은 생략함. 말이 필요없는 jetBrains
 
-# MSS(Malibu Sheet System)에 github .md 파일을 연결하는 법
+# github .md 파일을 연결하는 법
 * discover-jeju는 초기 데이터 적재를 위해 MSS(Malibu Sheet System)를 사용합니다.
     1. 먼저 github에 연결할 .md 파일에서 Raw 버튼을 눌러 원본 주소를 얻습니다.
 
