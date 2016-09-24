@@ -22,11 +22,11 @@
 * 투어 설명 수정
 * https://github.com/discover-jeju/trip_descriptions 저장소
 * https://github.com/discover-jeju/trip_descriptions/tree/master/docs 투어설명은 이쪽에 순번 대로 있다.
-* ![Edit](https://bitbucket.org/repo/6B4zXa/images/1905417508-2016-09-23.png) 연필 아이콘을 눌러 수정 가능. 파일 끝에 .md 인 것만 할 것
-* 새 파일 생성 시 ![createmakrdown.png](https://bitbucket.org/repo/6B4zXa/images/606508479-createmakrdown.png) Create new file 누르고
+* ![editButton.png](http://s16.postimg.org/ns7io5p05/edit_Button.png) 연필 아이콘을 눌러 수정 가능. 파일 끝에 .md 인 것만 할 것
+* 새 파일 생성 시 ![createmakrdown.png](http://s12.postimg.org/gfsgp03od/createmakrdown.png) Create new file 누르고
 * 파일 명을 빈 칸을 누른 뒤 <제목>.md 형식으로 만든다. (ex. 양봉체험.md ) 
 
-![editfilename.png](https://bitbucket.org/repo/6B4zXa/images/3984398925-editfilename.png)
+![editfilename.png](http://s15.postimg.org/xxa7qsrqz/editfilename.png)
 ## 외부자료 연결 (난이도 있음)
 * 단순 링크 - ```[]()``` 순으로 쓰고 []와 ()사이에 각각 **링크가 있는 문장**과 **링크 주소**를 적어넣음
 
@@ -49,5 +49,10 @@
 ```
 [![디스커버 제주 돌고래 탐사대 동영상](http://img.youtube.com/vi/EyehYqUnVz4/0.jpg)](https://www.youtube.com/watch?v=EyehYqUnVz4)
 ```
+
+# markdown 동영상 설명
+[![Markdown교육](http://img.youtube.com/vi/b-11kWCRydg/0.jpg)](https://www.youtube.com/watch?v=b-11kWCRydg)
+
+(클릭해서 봅시다!)
 
 * 약간 익숙하지 않을 수도 있지만 임의로 문서를 꾸미는 것을 제한하고 변경이력 관리가 용이한 매우 강력한 문서 저작 방법이므로 모두가 숙지하자!
